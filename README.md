@@ -165,7 +165,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Keyword Tracker</b></td>
     <td valign="top">What if the rank table is the chart?</td>
-    <td width="22%" valign="top" align="right"><a href="https://keyword-tracker-nine.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/keyword-tracker">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://denys-keyword-tracker.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/keyword-tracker">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Grocery first order</b></td>
@@ -196,8 +196,6 @@ In my prototypes a coding agent writes the first version and most of the fixes. 
 ### Ideas I want to try
 
 <!-- IDEAS:START -->
-- [Idea: Section cut (срез сцены)](https://github.com/sergushkincom/world-parts/issues/34) · [world-parts](https://github.com/sergushkincom/world-parts)
-
 Comment on an issue if you want to talk about it.
 <!-- IDEAS:END -->
 
