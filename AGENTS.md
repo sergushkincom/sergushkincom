@@ -6,7 +6,7 @@ Read [docs/PROJECT.md](docs/PROJECT.md) before editing `README.md`. This file is
 - One image gallery. Do not add a second grid of the same projects.
 - The full list is the four `<details>` groups under "By topic". GitHub strips JavaScript, so do not add a script, a filter widget, or an Action to maintain them. The weekly Action rewrites only the marked Recently shipped and Ideas blocks.
 - A Live link stays only after you have seen HTTP 200 yourself, following redirects. Use the homepage set on the GitHub repository when it returns 200.
-- Keyword Tracker is `https://keyword-tracker-nine.vercel.app` unless that homepage changes and the new one returns 200.
+- Keyword Tracker is `https://denys-keyword-tracker.vercel.app`. It returned 200 on 28 Nov 2026. The repository homepage is still the older Vercel URL; the profile uses this one.
 - Do not link healthcare-ui.
 - Do not link a repository or page that 404s when signed out. On 21 Nov 2026 that included the site theme and clia-prototype.
 - "This week" is one or two sentences in his own words. Keep the HTML comment that starts with `this-week`. Do not put a `[DENYS: ...]` note on that line. The weekly Action does not edit that line.
