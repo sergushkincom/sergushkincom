@@ -73,13 +73,13 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 ### Recently shipped
 
 <!-- SHIPPED:START -->
-- [Add an issue form for shelf suggestions](https://github.com/sergushkincom/design-engineering-shelf/pull/9) · [design-engineering-shelf](https://github.com/sergushkincom/design-engineering-shelf) · 23 Nov 2026
-- [Draw the strikethrough and show a two-step meter on review](https://github.com/sergushkincom/redline-supply/pull/3) · [redline-supply](https://github.com/sergushkincom/redline-supply) · 23 Nov 2026
-- [Drop a JSON notes file onto the atlas](https://github.com/sergushkincom/knowledge-atlas/pull/20) · [knowledge-atlas](https://github.com/sergushkincom/knowledge-atlas) · 23 Nov 2026
-- [Show how long the undo toast will stay](https://github.com/sergushkincom/permission-rings/pull/27) · [permission-rings](https://github.com/sergushkincom/permission-rings) · 23 Nov 2026
-- [Show the description when a project card is hovered](https://github.com/sergushkincom/projects-gallery/pull/3) · [projects-gallery](https://github.com/sergushkincom/projects-gallery) · 23 Nov 2026
+- [Show what changes before a decision, and why it was sent back](https://github.com/sergushkincom/agentic-ui/pull/64) · [agentic-ui](https://github.com/sergushkincom/agentic-ui) · 30 Nov 2026
+- [feat: let action steps ask before they run](https://github.com/sergushkincom/workflow-canvas/pull/49) · [workflow-canvas](https://github.com/sergushkincom/workflow-canvas) · 30 Nov 2026
+- [Replace the README screenshots with the dark theme and drop unused files](https://github.com/sergushkincom/battery-because/pull/10) · [battery-because](https://github.com/sergushkincom/battery-because) · 30 Nov 2026
+- [Add project links under the prototype line](https://github.com/sergushkincom/impact-compare/pull/7) · [impact-compare](https://github.com/sergushkincom/impact-compare) · 30 Nov 2026
+- [Add the project links under the page](https://github.com/sergushkincom/funding-radar/pull/8) · [funding-radar](https://github.com/sergushkincom/funding-radar) · 30 Nov 2026
 
-Live demos: [redline-supply](https://redline-supply-seven.vercel.app) · [knowledge-atlas](https://denys-knowledge-atlas.vercel.app) · [permission-rings](https://permission-rings.vercel.app) · [projects-gallery](https://projects-gallery-pi.vercel.app)
+Live demos: [agentic-ui](https://agentic-ui-docs.vercel.app) · [workflow-canvas](https://denys-workflow-canvas.vercel.app/experiments/workflow-canvas) · [battery-because](https://battery-because.vercel.app) · [impact-compare](https://impact-compare.vercel.app) · [funding-radar](https://funding-radar-two.vercel.app)
 <!-- SHIPPED:END -->
 
 ### By topic
@@ -196,6 +196,8 @@ In my prototypes a coding agent writes the first version and most of the fixes. 
 ### Ideas I want to try
 
 <!-- IDEAS:START -->
+- [Idea: Section cut (срез сцены)](https://github.com/sergushkincom/world-parts/issues/34) · [world-parts](https://github.com/sergushkincom/world-parts)
+
 Comment on an issue if you want to talk about it.
 <!-- IDEAS:END -->
 
