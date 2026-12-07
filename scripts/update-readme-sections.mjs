@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Rewrites the Recently shipped and Ideas blocks in README.md.
-// Reads public GitHub search results. Writes only the text between the markers.
+// Reads public GitHub search results. Writes only the text between those markers.
+// The card row under the banner, between RECENT-CARDS markers, is left as it is.
 
 import { readFileSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const README_PATH = join(dirname(fileURLToPath(import.meta.url)), "..", "README.md");
@@ -12,6 +13,8 @@ const SHIPPED_START = "<!-- SHIPPED:START -->";
 const SHIPPED_END = "<!-- SHIPPED:END -->";
 const IDEAS_START = "<!-- IDEAS:START -->";
 const IDEAS_END = "<!-- IDEAS:END -->";
+const CARDS_START = "<!-- RECENT-CARDS:START -->";
+const CARDS_END = "<!-- RECENT-CARDS:END -->";
 
 const PR_QUERY = "is:pr is:merged author:sergushkincom user:sergushkincom";
 const IDEA_QUERY = "is:issue is:open user:sergushkincom Idea in:title";
@@ -110,16 +113,36 @@ function replaceBlock(source, start, end, inner) {
   return `${source.slice(0, startAt + start.length)}\n${body}\n${source.slice(endAt)}`;
 }
 
+function recentCardsBlock(source) {
+  const start = source.indexOf(CARDS_START);
+  const end = source.indexOf(CARDS_END);
+  if (start < 0 || end < start) {
+    throw new Error("README is missing the recently shipped cards.");
+  }
+  if (source.indexOf(CARDS_START, start + CARDS_START.length) !== -1) {
+    throw new Error("README has more than one recently shipped card row.");
+  }
+  const galleryAt = source.indexOf("### Selected work");
+  if (galleryAt < 0 || start > galleryAt || end > galleryAt) {
+    throw new Error("The recently shipped cards have to stay under the banner, above the gallery.");
+  }
+  return source.slice(start, end + CARDS_END.length);
+}
+
 function applySections(source, shippedBody, ideasBody) {
   assertMarkersBelowGallery(source);
   const week = thisWeekBlock(source);
   const gallery = galleryBlock(source);
+  const cards = recentCardsBlock(source);
   const next = replaceBlock(replaceBlock(source, SHIPPED_START, SHIPPED_END, shippedBody), IDEAS_START, IDEAS_END, ideasBody);
   if (thisWeekBlock(next) !== week) {
     throw new Error("Refusing to change the This week line.");
   }
   if (galleryBlock(next) !== gallery) {
     throw new Error("Refusing to change the gallery.");
+  }
+  if (recentCardsBlock(next) !== cards) {
+    throw new Error("Refusing to change the recently shipped cards.");
   }
   return next;
 }
@@ -278,7 +301,12 @@ async function main() {
   console.log("Wrote README.md.");
 }
 
-main().catch((error) => {
-  console.error(error.message || error);
-  process.exitCode = 1;
-});
+export { applySections, recentCardsBlock, thisWeekBlock, galleryBlock };
+
+const invokedDirectly = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (invokedDirectly) {
+  main().catch((error) => {
+    console.error(error.message || error);
+    process.exitCode = 1;
+  });
+}

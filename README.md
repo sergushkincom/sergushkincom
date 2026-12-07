@@ -6,6 +6,42 @@
 </picture>
 </a>
 
+<!-- RECENT-CARDS:START -->
+### Recently shipped
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://ux-fixes-rouge.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/ux-fixes-dark.jpg">
+          <img alt="UX fixes: a log of interface problems, and one redesign." src="assets/shipped/ux-fixes-light.jpg" width="100%">
+        </picture>
+      </a>
+      <br><a href="https://ux-fixes-rouge.vercel.app">ux-fixes</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://world-parts.vercel.app/?room=workshop">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/world-parts-dark.jpg">
+          <img alt="World Parts: the workshop scan cut on a plane, with the X, Y and Z slider." src="assets/shipped/world-parts-light.jpg" width="100%">
+        </picture>
+      </a>
+      <br><a href="https://world-parts.vercel.app/?room=workshop">World Parts</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://lade-ten.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/lade-dark.jpg">
+          <img alt="Lade: a download page with a PDF open in the page, and a short video beside it." src="assets/shipped/lade-light.jpg" width="100%">
+        </picture>
+      </a>
+      <br><a href="https://lade-ten.vercel.app">Lade</a>
+    </td>
+  </tr>
+</table>
+<!-- RECENT-CARDS:END -->
+
 I design and build interfaces for software that acts on its own: an AI agent does part of the work, and a person stays in charge.
 14 years on complex systems: ERP, B2B SaaS, AI workflows. When a question is about latency, autonomy or trust, a static mock can't answer it, so I build the answer.
 
@@ -13,7 +49,7 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 
 <!-- this-week: edit the next line by hand. No GitHub Action. See docs/PROJECT.md. -->
 
-**This week.** I shipped the [Redline Supply](https://redline-supply-seven.vercel.app) prototype, gave [agentic-ui](https://agentic-ui-docs.vercel.app/changelog) thirteen n8n-style pieces for showing a running agent, made a comment in [Agentic UX Lab](https://agentic-ux-lab.vercel.app) open the exact moment in a session, and put together a CV page template for the site. I want the agent UI to show what the agent is doing and let you step in, not just a chat box.
+**This week.** I shipped the [Redline Supply](https://redline-supply-seven.vercel.app) prototype, gave [agentic-ui](https://agentic-ui-docs.vercel.app/changelog) thirteen n8n-style pieces for showing a running agent, made a comment in [Agentic UX Lab](https://agentic-ux-lab.vercel.app) open the exact moment in a session, and put together a CV page template for the site. I want the agent UI to show what the agent is doing and let you step in, not just a chat box. <!-- DENYS: your own words here -->
 
 ### Selected work
 

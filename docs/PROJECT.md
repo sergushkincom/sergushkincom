@@ -2,11 +2,11 @@
 
 This repository is the GitHub profile page: [github.com/sergushkincom](https://github.com/sergushkincom). GitHub renders `README.md` and strips JavaScript, so a filter has to be a `<details>` block, not a script.
 
-The page is, in order: the banner, two sentences, the **This week** line, one image gallery, **Recently shipped**, the full list grouped by topic, the note on working with AI agents, **Ideas I want to try**, a short career list, and the links.
+The page is, in order: the banner, a row of three Recently shipped cards, two sentences, the **This week** line, one image gallery, **Recently shipped**, the full list grouped by topic, the note on working with AI agents, **Ideas I want to try**, a short career list, and the links.
 
 ## This week
 
-The sentence under the introduction is edited by hand. An HTML comment directly above it starts with `this-week` and is only a reminder. Do not put a `[DENYS: ...]` note back on that line. Do not add a GitHub Action for this line. The weekly Action rewrites Recently shipped and Ideas only, and it leaves this sentence alone.
+The sentence under the introduction is edited by hand. An HTML comment directly above it starts with `this-week` and is only a reminder. The sentence line ends with `<!-- DENYS: your own words here -->`, so he can replace the words himself. Do not put a `[DENYS: ...]` note back on that line. Do not add a GitHub Action for this line. The weekly Action rewrites Recently shipped and Ideas only, and it leaves this sentence alone.
 
 On 21 Nov 2026 the line says, in first person: Redline Supply is live, agentic-ui got thirteen pieces for showing a running agent, a comment in Agentic UX Lab opens the exact moment in a session, and there is a CV page template for the site. The second sentence is the reason: show what the agent is doing and let a person step in, not just a chat box. The CV template has no public URL (`sergushkin.com/cv` redirects to `/about`, and the theme repository is not a public page), so the line does not link it.
 
@@ -18,7 +18,9 @@ The search is `is:pr is:merged author:sergushkincom user:sergushkincom`, on the 
 
 `.github/workflows/recently-shipped.yml` runs the script every Monday at 06:00 UTC, and when someone starts the workflow by hand. GitHub may start the scheduled run a few minutes late. The workflow commits `README.md` only when the generated text changed, as github-actions[bot]. It does not open a pull request, and it does not commit any other file.
 
-Do not edit the text between the markers by hand. The next run replaces it. Keep the markers below the gallery. If a marker is missing, or a rewrite would change the This week line or the gallery table, the script stops and writes nothing.
+Do not edit the text between the markers by hand. The next run replaces it. Keep the markers below the gallery. If a marker is missing, or a rewrite would change the This week line, the gallery table, or the card row under the banner, the script stops and writes nothing.
+
+The card row is the three pictures directly under the banner, between `<!-- RECENT-CARDS:START -->` and `<!-- RECENT-CARDS:END -->`. It is not the generated list, and it is not a second gallery of the same six projects. The Monday run does not rewrite it.
 
 ## Ideas
 
