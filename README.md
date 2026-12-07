@@ -109,13 +109,13 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 ### Recently shipped
 
 <!-- SHIPPED:START -->
-- [Show what changes before a decision, and why it was sent back](https://github.com/sergushkincom/agentic-ui/pull/64) · [agentic-ui](https://github.com/sergushkincom/agentic-ui) · 30 Nov 2026
-- [feat: let action steps ask before they run](https://github.com/sergushkincom/workflow-canvas/pull/49) · [workflow-canvas](https://github.com/sergushkincom/workflow-canvas) · 30 Nov 2026
-- [Replace the README screenshots with the dark theme and drop unused files](https://github.com/sergushkincom/battery-because/pull/10) · [battery-because](https://github.com/sergushkincom/battery-because) · 30 Nov 2026
-- [Add project links under the prototype line](https://github.com/sergushkincom/impact-compare/pull/7) · [impact-compare](https://github.com/sergushkincom/impact-compare) · 30 Nov 2026
-- [Add the project links under the page](https://github.com/sergushkincom/funding-radar/pull/8) · [funding-radar](https://github.com/sergushkincom/funding-radar) · 30 Nov 2026
+- [Animate the navigation and status icons](https://github.com/sergushkincom/battery-because/pull/14) · [battery-because](https://github.com/sergushkincom/battery-because) · 7 Dec 2026
+- [Add a status track on the annoyance log](https://github.com/sergushkincom/ux-fixes/pull/6) · [ux-fixes](https://github.com/sergushkincom/ux-fixes) · 7 Dec 2026
+- [Show an empty state when no keyword matches](https://github.com/sergushkincom/keyword-tracker/pull/22) · [keyword-tracker](https://github.com/sergushkincom/keyword-tracker) · 7 Dec 2026
+- [Show link notices as a gooey toast](https://github.com/sergushkincom/lade/pull/8) · [lade](https://github.com/sergushkincom/lade) · 7 Dec 2026
+- [Add three recently shipped cards under the banner](https://github.com/sergushkincom/sergushkincom/pull/24) · [sergushkincom](https://github.com/sergushkincom/sergushkincom) · 7 Dec 2026
 
-Live demos: [agentic-ui](https://agentic-ui-docs.vercel.app) · [workflow-canvas](https://denys-workflow-canvas.vercel.app/experiments/workflow-canvas) · [battery-because](https://battery-because.vercel.app) · [impact-compare](https://impact-compare.vercel.app) · [funding-radar](https://funding-radar-two.vercel.app)
+Live demos: [battery-because](https://battery-because.vercel.app) · [ux-fixes](https://ux-fixes-rouge.vercel.app) · [keyword-tracker](https://keyword-tracker-nine.vercel.app) · [lade](https://lade-ten.vercel.app)
 <!-- SHIPPED:END -->
 
 ### By topic
