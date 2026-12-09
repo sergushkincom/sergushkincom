@@ -127,7 +127,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
 <table>
   <tr>
     <td width="24%" valign="top"><b>agentic-ui</b></td>
-    <td valign="top">What the agent is doing, how sure it is, and where a person can take the work back.</td>
+    <td valign="top">What the agent is doing, how sure it is, and where a person can take the work back. Also as nodes in a <a href="https://agentic-ui-docs.vercel.app/examples/react-flow">React Flow canvas</a>.</td>
     <td width="22%" valign="top" align="right"><a href="https://agentic-ui-docs.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/agentic-ui">Repo</a></td>
   </tr>
   <tr>
@@ -207,6 +207,16 @@ The whole list. Open a theme. A live link is here only when that demo is up.
     <td width="24%" valign="top"><b>Grocery first order</b></td>
     <td valign="top">What if a new customer saw the deal before building the cart?</td>
     <td width="22%" valign="top" align="right"><a href="https://grocery-first-order-prototype.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/grocery-first-order-prototype">Repo</a></td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><b>UX fixes</b></td>
+    <td valign="top">What annoys me in products I use every day, and the fix, as a before and after you can drag.</td>
+    <td width="22%" valign="top" align="right"><a href="https://ux-fixes-rouge.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/ux-fixes">Repo</a></td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><b>Lade</b></td>
+    <td valign="top">Send heavy files as a link, with no account, and set how long the link lives.</td>
+    <td width="22%" valign="top" align="right"><a href="https://lade-ten.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/lade">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Design engineering shelf</b></td>
