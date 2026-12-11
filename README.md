@@ -115,7 +115,7 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 - [Show link notices as a gooey toast](https://github.com/sergushkincom/lade/pull/8) · [lade](https://github.com/sergushkincom/lade) · 7 Dec 2026
 - [Add three recently shipped cards under the banner](https://github.com/sergushkincom/sergushkincom/pull/24) · [sergushkincom](https://github.com/sergushkincom/sergushkincom) · 7 Dec 2026
 
-Live demos: [battery-because](https://battery-because.vercel.app) · [ux-fixes](https://ux-fixes-rouge.vercel.app) · [keyword-tracker](https://keyword-tracker-nine.vercel.app) · [lade](https://lade-ten.vercel.app)
+Live demos: [battery-because](https://battery-because.vercel.app) · [ux-fixes](https://ux-fixes-rouge.vercel.app) · [keyword-tracker](https://denys-keyword-tracker.vercel.app) · [lade](https://lade-ten.vercel.app)
 <!-- SHIPPED:END -->
 
 ### By topic
