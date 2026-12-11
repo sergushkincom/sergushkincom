@@ -35,7 +35,7 @@ Four groups: Agentic UI & AI agents, 3D & spatial, ERP & B2B tools, Small tools 
 Each row is the name, one plain sentence, a Live link, and a Repo link.
 
 - Add a Live link only after a request to that URL returns 200. A redirect that ends on 200 counts. If it does not, leave the live link off.
-- Prefer the homepage set on the GitHub repository when that homepage returns 200. Keyword Tracker is `https://denys-keyword-tracker.vercel.app`. Both that address and `https://keyword-tracker-nine.vercel.app` returned 200 on 28 Nov 2026. The profile uses the first. The repository homepage is still the older one.
+- Prefer the homepage set on the GitHub repository when that homepage returns 200. Keyword Tracker is `https://denys-keyword-tracker.vercel.app`. Both that address and `https://denys-keyword-tracker.vercel.app` returned 200 on 28 Nov 2026. The profile uses the first. The repository homepage is still the older one.
 - The gallery may open the screen in the picture. The topic row opens the repository homepage. Both have to return 200. On 21 Nov 2026 the gallery deep links were the Redline review table and the Because "why revenue changed" page.
 - A Repo link has to be a public GitHub page. If it 404s while signed out, do not link it.
 - Design engineering shelf has no separate demo. The row links the repository only.
