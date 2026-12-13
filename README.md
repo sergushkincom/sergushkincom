@@ -49,7 +49,7 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 
 <!-- this-week: edit the next line by hand. No GitHub Action. See docs/PROJECT.md. -->
 
-**This week.** I shipped the [Redline Supply](https://redline-supply-seven.vercel.app) prototype, gave [agentic-ui](https://agentic-ui-docs.vercel.app/changelog) thirteen n8n-style pieces for showing a running agent, made a comment in [Agentic UX Lab](https://agentic-ux-lab.vercel.app) open the exact moment in a session, and put together a CV page template for the site. I want the agent UI to show what the agent is doing and let you step in, not just a chat box. <!-- DENYS: your own words here -->
+**This week.** I shipped the [Redline Supply](https://redline-supply-seven.vercel.app) prototype, gave [agentic-ui](https://agentic-ui-docs.vercel.app/changelog) thirteen n8n-style pieces for showing a running agent, made a comment in [Agentic UX Lab](https://agentic-ux-lab.pages.dev) open the exact moment in a session, and put together a CV page template for the site. I want the agent UI to show what the agent is doing and let you step in, not just a chat box. <!-- DENYS: your own words here -->
 
 ### Selected work
 
@@ -90,15 +90,15 @@ I design and build interfaces for software that acts on its own: an AI agent doe
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://denys-workflow-canvas.vercel.app/experiments/workflow-canvas"><img src="assets/cards/card-workflow-canvas.jpg" alt="Workflow canvas: a flow that stops when it is not sure" width="100%"></a>
-      <br><b>Workflow canvas</b> · <a href="https://denys-workflow-canvas.vercel.app/experiments/workflow-canvas">Live</a> · <a href="https://github.com/sergushkincom/workflow-canvas">Repo</a>
+      <a href="https://workflow-canvas.pages.dev/experiments/workflow-canvas"><img src="assets/cards/card-workflow-canvas.jpg" alt="Workflow canvas: a flow that stops when it is not sure" width="100%"></a>
+      <br><b>Workflow canvas</b> · <a href="https://workflow-canvas.pages.dev/experiments/workflow-canvas">Live</a> · <a href="https://github.com/sergushkincom/workflow-canvas">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/workflow-canvas.gif" alt="A test run that stops at 62 percent and asks before it routes the ticket." width="100%">
       </details>
     </td>
     <td width="50%" valign="top">
-      <a href="https://denys-knowledge-atlas.vercel.app"><img src="assets/cards/card-knowledge-atlas.jpg" alt="Knowledge Atlas: notes on a graph, and the ones the AI was unsure about" width="100%"></a>
-      <br><b>Knowledge Atlas</b> · <a href="https://denys-knowledge-atlas.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/knowledge-atlas">Repo</a>
+      <a href="https://knowledge-atlas-abj.pages.dev"><img src="assets/cards/card-knowledge-atlas.jpg" alt="Knowledge Atlas: notes on a graph, and the ones the AI was unsure about" width="100%"></a>
+      <br><b>Knowledge Atlas</b> · <a href="https://knowledge-atlas-abj.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/knowledge-atlas">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/knowledge-atlas.gif" alt="Re-sorting the notes. Corrections stay where you put them." width="100%">
       </details>
@@ -115,7 +115,7 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 - [Show link notices as a gooey toast](https://github.com/sergushkincom/lade/pull/8) · [lade](https://github.com/sergushkincom/lade) · 7 Dec 2026
 - [Add three recently shipped cards under the banner](https://github.com/sergushkincom/sergushkincom/pull/24) · [sergushkincom](https://github.com/sergushkincom/sergushkincom) · 7 Dec 2026
 
-Live demos: [battery-because](https://battery-because.vercel.app) · [ux-fixes](https://ux-fixes-rouge.vercel.app) · [keyword-tracker](https://keyword-tracker-nine.vercel.app) · [lade](https://lade-ten.vercel.app)
+Live demos: [battery-because](https://battery-because.vercel.app) · [ux-fixes](https://ux-fixes-rouge.vercel.app) · [keyword-tracker](https://keyword-tracker-b3d.pages.dev) · [lade](https://lade-ten.vercel.app)
 <!-- SHIPPED:END -->
 
 ### By topic
@@ -138,12 +138,12 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Workflow canvas</b></td>
     <td valign="top">A ticket flow that stops and asks when it is not sure.</td>
-    <td width="22%" valign="top" align="right"><a href="https://denys-workflow-canvas.vercel.app/experiments/workflow-canvas">Live</a> · <a href="https://github.com/sergushkincom/workflow-canvas">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://workflow-canvas.pages.dev/experiments/workflow-canvas">Live</a> · <a href="https://github.com/sergushkincom/workflow-canvas">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Knowledge Atlas</b></td>
     <td valign="top">Notes an AI grouped, with the low-confidence ones marked so you can overrule them.</td>
-    <td width="22%" valign="top" align="right"><a href="https://denys-knowledge-atlas.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/knowledge-atlas">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://knowledge-atlas-abj.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/knowledge-atlas">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Permission rings</b></td>
@@ -153,7 +153,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Agentic UX Lab</b></td>
     <td valign="top">Interaction experiments for AI software, built in code.</td>
-    <td width="22%" valign="top" align="right"><a href="https://agentic-ux-lab.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/agentic-ux-lab">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://agentic-ux-lab.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/agentic-ux-lab">Repo</a></td>
   </tr>
 </table>
 </details>
@@ -201,12 +201,12 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Keyword Tracker</b></td>
     <td valign="top">What if the rank table is the chart?</td>
-    <td width="22%" valign="top" align="right"><a href="https://denys-keyword-tracker.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/keyword-tracker">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://keyword-tracker-b3d.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/keyword-tracker">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Grocery first order</b></td>
     <td valign="top">What if a new customer saw the deal before building the cart?</td>
-    <td width="22%" valign="top" align="right"><a href="https://grocery-first-order-prototype.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/grocery-first-order-prototype">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://grocery-first-order-prototype.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/grocery-first-order-prototype">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>UX fixes</b></td>
