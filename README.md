@@ -30,13 +30,13 @@
       <br><a href="https://world-parts.vercel.app/?room=workshop">World Parts</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://lade-3ev.pages.dev">
+      <a href="https://lade-ten.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/lade-dark.jpg">
           <img alt="Lade: a download page with a PDF open in the page, and a short video beside it." src="assets/shipped/lade-light.jpg" width="100%">
         </picture>
       </a>
-      <br><a href="https://lade-3ev.pages.dev">Lade</a>
+      <br><a href="https://lade-ten.vercel.app">Lade</a>
     </td>
   </tr>
 </table>
@@ -81,8 +81,8 @@ I design and build interfaces for software that acts on its own: an AI agent doe
       </details>
     </td>
     <td width="50%" valign="top">
-      <a href="https://battery-because.pages.dev/assets/lechfeld-1/why?role=owner&amp;portfolio=kestrel&amp;period=7d&amp;loc=en-GB&amp;date=2026-11-18"><img src="assets/cards/card-battery-because.jpg" alt="Because: a battery console where the revenue comes with a reason" width="100%"></a>
-      <br><b>Because</b> · <a href="https://battery-because.pages.dev/assets/lechfeld-1/why?role=owner&amp;portfolio=kestrel&amp;period=7d&amp;loc=en-GB&amp;date=2026-11-18">Live</a> · <a href="https://github.com/sergushkincom/battery-because">Repo</a>
+      <a href="https://battery-because.vercel.app/assets/lechfeld-1/why?role=owner&amp;portfolio=kestrel&amp;period=7d&amp;loc=en-GB&amp;date=2026-11-18"><img src="assets/cards/card-battery-because.jpg" alt="Because: a battery console where the revenue comes with a reason" width="100%"></a>
+      <br><b>Because</b> · <a href="https://battery-because.vercel.app/assets/lechfeld-1/why?role=owner&amp;portfolio=kestrel&amp;period=7d&amp;loc=en-GB&amp;date=2026-11-18">Live</a> · <a href="https://github.com/sergushkincom/battery-because">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/battery-because.gif" alt="The revenue bridge drawing itself, bar by bar." width="100%">
       </details>
@@ -109,13 +109,13 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 ### Recently shipped
 
 <!-- SHIPPED:START -->
-- [Animate the navigation and status icons](https://github.com/sergushkincom/battery-because/pull/14) · [battery-because](https://github.com/sergushkincom/battery-because) · 7 Dec 2026
-- [Add a status track on the annoyance log](https://github.com/sergushkincom/ux-fixes/pull/6) · [ux-fixes](https://github.com/sergushkincom/ux-fixes) · 7 Dec 2026
-- [Show an empty state when no keyword matches](https://github.com/sergushkincom/keyword-tracker/pull/22) · [keyword-tracker](https://github.com/sergushkincom/keyword-tracker) · 7 Dec 2026
-- [Show link notices as a gooey toast](https://github.com/sergushkincom/lade/pull/8) · [lade](https://github.com/sergushkincom/lade) · 7 Dec 2026
-- [Add three recently shipped cards under the banner](https://github.com/sergushkincom/sergushkincom/pull/24) · [sergushkincom](https://github.com/sergushkincom/sergushkincom) · 7 Dec 2026
+- [Real Cloudflare address](https://github.com/sergushkincom/lade/pull/11) · [lade](https://github.com/sergushkincom/lade) · 14 Dec 2026
+- [Mark machine-made numbers with an explainable AI label](https://github.com/sergushkincom/battery-because/pull/17) · [battery-because](https://github.com/sergushkincom/battery-because) · 14 Dec 2026
+- [Add a difference block to the comparison](https://github.com/sergushkincom/impact-compare/pull/9) · [impact-compare](https://github.com/sergushkincom/impact-compare) · 14 Dec 2026
+- [Show open roles per day as a sparkline](https://github.com/sergushkincom/funding-radar/pull/12) · [funding-radar](https://github.com/sergushkincom/funding-radar) · 14 Dec 2026
+- [Show each keyword's rank trend from its name](https://github.com/sergushkincom/keyword-tracker/pull/24) · [keyword-tracker](https://github.com/sergushkincom/keyword-tracker) · 14 Dec 2026
 
-Live demos: [battery-because](https://battery-because.pages.dev) · [ux-fixes](https://ux-fixes-rouge.vercel.app) · [keyword-tracker](https://keyword-tracker-b3d.pages.dev) · [lade](https://lade-3ev.pages.dev)
+Live demos: [lade](https://lade-3ev.pages.dev) · [battery-because](https://battery-because.pages.dev) · [impact-compare](https://impact-compare.vercel.app) · [funding-radar](https://funding-radar-4zo.pages.dev) · [keyword-tracker](https://keyword-tracker-b3d.pages.dev)
 <!-- SHIPPED:END -->
 
 ### By topic
@@ -133,7 +133,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Because</b></td>
     <td valign="top">A battery console where every number comes with the reason.</td>
-    <td width="22%" valign="top" align="right"><a href="https://battery-because.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/battery-because">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://battery-because.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/battery-because">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Workflow canvas</b></td>
@@ -180,12 +180,12 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>ERP navigation</b></td>
     <td valign="top">Six navigation layers on one ERP screen, and one rule so they agree.</td>
-    <td width="22%" valign="top" align="right"><a href="https://erp-navigation-concept.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/erp-navigation-concept">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://erp-navigation-concept.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/erp-navigation-concept">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Funding radar</b></td>
     <td valign="top">Which Munich-area startups have fresh money, an open role, and a reason to talk now?</td>
-    <td width="22%" valign="top" align="right"><a href="https://funding-radar-4zo.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/funding-radar">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://funding-radar-two.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/funding-radar">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Relative</b></td>
@@ -216,7 +216,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Lade</b></td>
     <td valign="top">Send heavy files as a link, with no account, and set how long the link lives.</td>
-    <td width="22%" valign="top" align="right"><a href="https://lade-3ev.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/lade">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://lade-ten.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/lade">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Design engineering shelf</b></td>
@@ -242,7 +242,7 @@ In my prototypes a coding agent writes the first version and most of the fixes. 
 ### Ideas I want to try
 
 <!-- IDEAS:START -->
-- [Idea: Section cut (срез сцены)](https://github.com/sergushkincom/world-parts/issues/34) · [world-parts](https://github.com/sergushkincom/world-parts)
+No open issue is titled Idea: yet.
 
 Comment on an issue if you want to talk about it.
 <!-- IDEAS:END -->
