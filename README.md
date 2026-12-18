@@ -12,31 +12,31 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://ux-fixes-rouge.vercel.app">
+      <a href="https://echo-exy.pages.dev/cases/northern-lights-glasshouse">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/ux-fixes-dark.jpg">
-          <img alt="UX fixes: a log of interface problems, and one redesign." src="assets/shipped/ux-fixes-light.jpg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/echo-dark.jpg">
+          <img alt="Echo: the chorus hook marked on both waveforms, called a strong match." src="assets/shipped/echo-light.jpg" width="100%">
         </picture>
       </a>
-      <br><a href="https://ux-fixes-rouge.vercel.app">ux-fixes</a>
+      <br><a href="https://echo-exy.pages.dev/cases/northern-lights-glasshouse">Echo</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://world-parts.vercel.app/?room=workshop">
+      <a href="https://github.com/sergushkincom/instaffo-application-flow">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/world-parts-dark.jpg">
-          <img alt="World Parts: the workshop scan cut on a plane, with the X, Y and Z slider." src="assets/shipped/world-parts-light.jpg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/instaffo-dark.jpg">
+          <img alt="Application flow: the first questions on a phone, with the notice period filled in." src="assets/shipped/instaffo-light.jpg" width="100%">
         </picture>
       </a>
-      <br><a href="https://world-parts.vercel.app/?room=workshop">World Parts</a>
+      <br><a href="https://github.com/sergushkincom/instaffo-application-flow">Application flow</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://lade-3ev.pages.dev">
+      <a href="https://agentic-ui-docs.vercel.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/lade-dark.jpg">
-          <img alt="Lade: a download page with a PDF open in the page, and a short video beside it." src="assets/shipped/lade-light.jpg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/agentic-ui-dark.jpg">
+          <img alt="agentic-ui: how sure the agent is, and a cost centre a person can change." src="assets/shipped/agentic-ui-light.jpg" width="100%">
         </picture>
       </a>
-      <br><a href="https://lade-3ev.pages.dev">Lade</a>
+      <br><a href="https://agentic-ui-docs.vercel.app">agentic-ui</a>
     </td>
   </tr>
 </table>
@@ -217,6 +217,16 @@ The whole list. Open a theme. A live link is here only when that demo is up.
     <td width="24%" valign="top"><b>Lade</b></td>
     <td valign="top">Send heavy files as a link, with no account, and set how long the link lives.</td>
     <td width="22%" valign="top" align="right"><a href="https://lade-3ev.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/lade">Repo</a></td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><b>Echo</b></td>
+    <td valign="top">Is it the same song? The report shows the matching bars, then a person decides.</td>
+    <td width="22%" valign="top" align="right"><a href="https://echo-exy.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/echo">Repo</a></td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><b>Application flow</b></td>
+    <td valign="top">The questions after you start an application, in small groups, on a phone.</td>
+    <td width="22%" valign="top" align="right"><a href="https://github.com/sergushkincom/instaffo-application-flow">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Design engineering shelf</b></td>
