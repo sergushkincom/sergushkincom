@@ -12,7 +12,7 @@ On 21 Nov 2026 the line says, in first person: Redline Supply is live, agentic-u
 
 ## Recently shipped
 
-The block under the gallery, between `<!-- SHIPPED:START -->` and `<!-- SHIPPED:END -->`, is rewritten by `scripts/update-readme-sections.mjs`. It lists the five most recently merged pull requests in the public repositories. Each line has the title, which links to the pull request, the repository, and the merge date in UTC. When one of those repositories has a homepage set to a web address, that address is listed under Live demos. A homepage that is only github.com, or only sergushkin.com, is left off. This repository's homepage is the personal site, so it is not a live demo. The script does not check that a homepage returns 200. The Live links in the gallery and in By topic still follow that rule.
+The block under the gallery, between `<!-- SHIPPED:START -->` and `<!-- SHIPPED:END -->`, is rewritten by `scripts/update-readme-sections.mjs`. It lists the five most recently merged pull requests in the public repositories. Each line has the title, which links to the pull request, the repository, and the merge date in UTC. When one of those repositories has a homepage set to a web address, that address is listed under Live demos. A homepage that is only github.com, or only the personal site (`sergushkin.dev`, or the old `sergushkin.com` address), is left off. This repository's homepage is the personal site, so it is not a live demo. The script does not check that a homepage returns 200. The Live links in the gallery and in By topic still follow that rule.
 
 The search is `is:pr is:merged author:sergushkincom user:sergushkincom`, on the public GitHub API, with `GITHUB_TOKEN`. If the token cannot read public search, the script tries once without it.
 

@@ -1,8 +1,8 @@
 <!-- Banner pixel glints are an original SVG animation, inspired by pixelfx (MIT) by Patch and Hugo Duprez: https://github.com/patch-gg/pixelfx -->
-<a href="https://sergushkin.com">
+<a href="https://sergushkin.dev">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Denys Sergushkin. Systems thinker, design engineer, agentic UX. Opens sergushkin.com." src="assets/banner-light.svg" width="100%">
+  <img alt="Denys Sergushkin. Systems thinker, design engineer, agentic UX. Opens sergushkin.dev." src="assets/banner-light.svg" width="100%">
 </picture>
 </a>
 
@@ -45,7 +45,7 @@
 I design and build interfaces for software that acts on its own: an AI agent does part of the work, and a person stays in charge.
 14 years on complex systems: ERP, B2B SaaS, AI workflows. When a question is about latency, autonomy or trust, a static mock can't answer it, so I build the answer.
 
-**Open to roles.** Design engineer or principal product designer, permanent, based in Munich. [About and CV](https://sergushkin.com/about)
+**Open to roles.** Design engineer or principal product designer, permanent, based in Munich. [About and CV](https://sergushkin.dev/cv)
 
 <!-- this-week: edit the next line by hand. No GitHub Action. See docs/PROJECT.md. -->
 
@@ -264,4 +264,4 @@ Comment on an issue if you want to talk about it.
 - **Gelato**: led 6 designers across 15 countries; mobile redesign with a 20%+ conversion uplift.
 - **Microsoft**: started on Dynamics AX (Finance, Logistics, Manufacturing).
 
-[sergushkin.com](https://sergushkin.com) · [LinkedIn](https://linkedin.com/in/sergushkincom) · [X](https://x.com/sergushkincom) · [Dribbble](https://dribbble.com/sergushkincom) · [Behance](https://behance.net/sergushkincom)
+[sergushkin.dev](https://sergushkin.dev) · [LinkedIn](https://linkedin.com/in/sergushkincom) · [X](https://x.com/sergushkincom) · [Behance](https://behance.net/sergushkincom)

@@ -60,9 +60,9 @@
 <path d="M211.138 27.2229V0.703125H216.917L227.556 18.4687V0.703125H233.001V27.2229H227.347L216.624 9.41454V27.2229H211.138Z" fill="#010101"/>
 </g>
 <g class="l chip">
-  <rect x="922.2" y="44" width="122.1" height="30" rx="3" fill="#FFE33B"/>
-  <text class="s" x="934.2" y="64" style="fill:#000">SAY HELLO</text>
-  <text class="s" x="1216" y="64" text-anchor="end">SERGUSHKIN.COM</text>
+  <rect x="926.4" y="44" width="122.1" height="30" rx="3" fill="#FFE33B"/>
+  <text class="s" x="938.4" y="64" style="fill:#000">SAY HELLO</text>
+  <text class="s" x="1216" y="64" text-anchor="end">SERGUSHKIN.DEV</text>
 </g>
 <g class="l l1"><text class="h" x="64" y="170">SYSTEMS THINKER</text></g>
 <g class="l l2"><text class="h" x="132" y="252">D</text><rect class="bar b0" x="191.9" y="197.4" width="75.9" height="7.1" fill="#000"/><rect class="bar b1" x="191.9" y="221.2" width="75.9" height="7.1" fill="#000"/><rect class="bar b2" x="191.9" y="244.9" width="75.9" height="7.1" fill="#000"/><text class="h" x="272.5" y="252">SIGN ENGINEER</text></g>
