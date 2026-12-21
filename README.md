@@ -109,13 +109,13 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 ### Recently shipped
 
 <!-- SHIPPED:START -->
-- [Real Cloudflare address](https://github.com/sergushkincom/lade/pull/11) · [lade](https://github.com/sergushkincom/lade) · 14 Dec 2026
-- [Mark machine-made numbers with an explainable AI label](https://github.com/sergushkincom/battery-because/pull/17) · [battery-because](https://github.com/sergushkincom/battery-because) · 14 Dec 2026
-- [Add a difference block to the comparison](https://github.com/sergushkincom/impact-compare/pull/9) · [impact-compare](https://github.com/sergushkincom/impact-compare) · 14 Dec 2026
-- [Show open roles per day as a sparkline](https://github.com/sergushkincom/funding-radar/pull/12) · [funding-radar](https://github.com/sergushkincom/funding-radar) · 14 Dec 2026
-- [Show each keyword's rank trend from its name](https://github.com/sergushkincom/keyword-tracker/pull/24) · [keyword-tracker](https://github.com/sergushkincom/keyword-tracker) · 14 Dec 2026
+- [Show approval triage progress, filters, undo, and clicks saved](https://github.com/sergushkincom/agentic-ux-lab/pull/46) · [agentic-ux-lab](https://github.com/sergushkincom/agentic-ux-lab) · 21 Dec 2026
+- [Show keyboard shortcuts from the first screen](https://github.com/sergushkincom/erp-navigation-concept/pull/20) · [erp-navigation-concept](https://github.com/sergushkincom/erp-navigation-concept) · 21 Dec 2026
+- [Add search, match highlights, and a reset for empty filters](https://github.com/sergushkincom/projects-gallery/pull/26) · [projects-gallery](https://github.com/sergushkincom/projects-gallery) · 21 Dec 2026
+- [Add a view cube to Live 3D](https://github.com/sergushkincom/world-parts/pull/53) · [world-parts](https://github.com/sergushkincom/world-parts) · 21 Dec 2026
+- [Add staggered times and a confirmation receipt](https://github.com/sergushkincom/healthcare-ui/pull/14) · [healthcare-ui](https://github.com/sergushkincom/healthcare-ui) · 21 Dec 2026
 
-Live demos: [lade](https://lade-3ev.pages.dev) · [battery-because](https://battery-because.pages.dev) · [impact-compare](https://impact-compare.vercel.app) · [funding-radar](https://funding-radar-4zo.pages.dev) · [keyword-tracker](https://keyword-tracker-b3d.pages.dev)
+Live demos: [agentic-ux-lab](https://agentic-ux-lab.pages.dev) · [erp-navigation-concept](https://erp-navigation-concept.pages.dev) · [projects-gallery](https://projects-gallery-pi.vercel.app) · [world-parts](https://world-parts.vercel.app) · [healthcare-ui](https://healthcare-ui.pages.dev)
 <!-- SHIPPED:END -->
 
 ### By topic
