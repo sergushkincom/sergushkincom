@@ -224,7 +224,7 @@ function isLiveHomepage(homepage) {
   const value = String(homepage || "").trim();
   if (!/^https?:\/\//i.test(value)) return false;
   if (/^https?:\/\/(www\.)?github\.com(\/|$)/i.test(value)) return false;
-  if (/^https?:\/\/(www\.)?sergushkin\.com\/?$/i.test(value)) return false;
+  if (/^https?:\/\/(www\.)?sergushkin\.(com|dev)\/?$/i.test(value)) return false;
   return true;
 }
 
