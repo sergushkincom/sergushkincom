@@ -30,13 +30,13 @@
       <br><a href="https://github.com/sergushkincom/instaffo-application-flow">Application flow</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://agentic-ui-docs.vercel.app">
+      <a href="https://agentic-ui-2j6.pages.dev">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/agentic-ui-dark.jpg">
           <img alt="agentic-ui: how sure the agent is, and a cost centre a person can change." src="assets/shipped/agentic-ui-light.jpg" width="100%">
         </picture>
       </a>
-      <br><a href="https://agentic-ui-docs.vercel.app">agentic-ui</a>
+      <br><a href="https://agentic-ui-2j6.pages.dev">agentic-ui</a>
     </td>
   </tr>
 </table>
@@ -49,24 +49,24 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 
 <!-- this-week: edit the next line by hand. No GitHub Action. See docs/PROJECT.md. -->
 
-**This week.** I shipped the [Redline Supply](https://redline-supply-seven.vercel.app) prototype, gave [agentic-ui](https://agentic-ui-docs.vercel.app/changelog) thirteen n8n-style pieces for showing a running agent, made a comment in [Agentic UX Lab](https://agentic-ux-lab.pages.dev) open the exact moment in a session, and put together a CV page template for the site. I want the agent UI to show what the agent is doing and let you step in, not just a chat box. <!-- DENYS: your own words here -->
+**This week.** I shipped the [Redline Supply](https://redline-supply.pages.dev) prototype, gave [agentic-ui](https://agentic-ui-2j6.pages.dev/changelog) thirteen n8n-style pieces for showing a running agent, made a comment in [Agentic UX Lab](https://agentic-ux-lab.pages.dev) open the exact moment in a session, and put together a CV page template for the site. I want the agent UI to show what the agent is doing and let you step in, not just a chat box. <!-- DENYS: your own words here -->
 
 ### Selected work
 
-<p align="center"><a href="https://projects-gallery-pi.vercel.app"><b>Browse all prototypes by topic</b></a></p>
+<p align="center"><a href="https://projects-gallery-16e.pages.dev"><b>Browse all prototypes by topic</b></a></p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://world-parts.vercel.app"><img src="assets/cards/card-world-parts.jpg" alt="World Parts: a pump lifted out of the workshop scan, with the parts in that unit" width="100%"></a>
-      <br><b>World Parts</b> · <a href="https://world-parts.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/world-parts">Repo</a>
+      <a href="https://world-parts.pages.dev"><img src="assets/cards/card-world-parts.jpg" alt="World Parts: a pump lifted out of the workshop scan, with the parts in that unit" width="100%"></a>
+      <br><b>World Parts</b> · <a href="https://world-parts.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/world-parts">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/world-parts.gif" alt="The view moves from the storeroom into the corridor." width="100%">
       </details>
     </td>
     <td width="50%" valign="top">
-      <a href="https://agentic-ui-docs.vercel.app"><img src="assets/cards/card-agentic-ui.jpg" alt="agentic-ui: how sure the agent is, and a cost centre a person can change" width="100%"></a>
-      <br><b>agentic-ui</b> · <a href="https://agentic-ui-docs.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/agentic-ui">Repo</a>
+      <a href="https://agentic-ui-2j6.pages.dev"><img src="assets/cards/card-agentic-ui.jpg" alt="agentic-ui: how sure the agent is, and a cost centre a person can change" width="100%"></a>
+      <br><b>agentic-ui</b> · <a href="https://agentic-ui-2j6.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/agentic-ui">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/agentic-ui.gif" alt="An agent run checking an invoice, step by step." width="100%">
       </details>
@@ -74,8 +74,8 @@ I design and build interfaces for software that acts on its own: an AI agent doe
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://redline-supply-seven.vercel.app/requests/cmp_rohs/review"><img src="assets/cards/card-redline-supply.jpg" alt="Redline Supply: the current value beside the supplier's answer" width="100%"></a>
-      <br><b>Redline Supply</b> · <a href="https://redline-supply-seven.vercel.app/requests/cmp_rohs/review">Live</a> · <a href="https://github.com/sergushkincom/redline-supply">Repo</a>
+      <a href="https://redline-supply.pages.dev/requests/cmp_rohs/review"><img src="assets/cards/card-redline-supply.jpg" alt="Redline Supply: the current value beside the supplier's answer" width="100%"></a>
+      <br><b>Redline Supply</b> · <a href="https://redline-supply.pages.dev/requests/cmp_rohs/review">Live</a> · <a href="https://github.com/sergushkincom/redline-supply">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/redline-supply.gif" alt="Approving an IBAN that needs a second person." width="100%">
       </details>
@@ -127,8 +127,8 @@ The whole list. Open a theme. A live link is here only when that demo is up.
 <table>
   <tr>
     <td width="24%" valign="top"><b>agentic-ui</b></td>
-    <td valign="top">What the agent is doing, how sure it is, and where a person can take the work back. Also as nodes in a <a href="https://agentic-ui-docs.vercel.app/examples/react-flow">React Flow canvas</a>.</td>
-    <td width="22%" valign="top" align="right"><a href="https://agentic-ui-docs.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/agentic-ui">Repo</a></td>
+    <td valign="top">What the agent is doing, how sure it is, and where a person can take the work back. Also as nodes in a <a href="https://agentic-ui-2j6.pages.dev/examples/react-flow">React Flow canvas</a>.</td>
+    <td width="22%" valign="top" align="right"><a href="https://agentic-ui-2j6.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/agentic-ui">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Because</b></td>
@@ -148,7 +148,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Permission rings</b></td>
     <td valign="top">How far a scheduling agent may go with other people's time.</td>
-    <td width="22%" valign="top" align="right"><a href="https://permission-rings.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/permission-rings">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://permission-rings.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/permission-rings">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Agentic UX Lab</b></td>
@@ -164,7 +164,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>World Parts</b></td>
     <td valign="top">Find a spare part in a segmented 3D plant, room by room.</td>
-    <td width="22%" valign="top" align="right"><a href="https://world-parts.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/world-parts">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://world-parts.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/world-parts">Repo</a></td>
   </tr>
 </table>
 </details>
@@ -175,7 +175,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Redline Supply</b></td>
     <td valign="top">Ask suppliers once, then approve every change with the old value, the new value, and the source.</td>
-    <td width="22%" valign="top" align="right"><a href="https://redline-supply-seven.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/redline-supply">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://redline-supply.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/redline-supply">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>ERP navigation</b></td>
@@ -190,7 +190,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Relative</b></td>
     <td valign="top">Whether one product is actually lower-impact, and which stage of its life makes the gap.</td>
-    <td width="22%" valign="top" align="right"><a href="https://impact-compare.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/impact-compare">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://impact-compare.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/impact-compare">Repo</a></td>
   </tr>
 </table>
 </details>
