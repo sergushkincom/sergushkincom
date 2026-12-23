@@ -12,13 +12,13 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://echo-exy.pages.dev/cases/northern-lights-glasshouse">
+      <a href="https://echo.sergushkin.dev/cases/northern-lights-glasshouse">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/echo-dark.jpg">
           <img alt="Echo: the chorus hook marked on both waveforms, called a strong match." src="assets/shipped/echo-light.jpg" width="100%">
         </picture>
       </a>
-      <br><a href="https://echo-exy.pages.dev/cases/northern-lights-glasshouse">Echo</a>
+      <br><a href="https://echo.sergushkin.dev/cases/northern-lights-glasshouse">Echo</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/sergushkincom/instaffo-application-flow">
@@ -30,13 +30,13 @@
       <br><a href="https://github.com/sergushkincom/instaffo-application-flow">Application flow</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://agentic-ui-docs.vercel.app">
+      <a href="https://agentic-ui.sergushkin.dev">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/agentic-ui-dark.jpg">
           <img alt="agentic-ui: how sure the agent is, and a cost centre a person can change." src="assets/shipped/agentic-ui-light.jpg" width="100%">
         </picture>
       </a>
-      <br><a href="https://agentic-ui-docs.vercel.app">agentic-ui</a>
+      <br><a href="https://agentic-ui.sergushkin.dev">agentic-ui</a>
     </td>
   </tr>
 </table>
@@ -49,24 +49,24 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 
 <!-- this-week: edit the next line by hand. No GitHub Action. See docs/PROJECT.md. -->
 
-**This week.** I shipped the [Redline Supply](https://redline-supply-seven.vercel.app) prototype, gave [agentic-ui](https://agentic-ui-docs.vercel.app/changelog) thirteen n8n-style pieces for showing a running agent, made a comment in [Agentic UX Lab](https://agentic-ux-lab.pages.dev) open the exact moment in a session, and put together a CV page template for the site. I want the agent UI to show what the agent is doing and let you step in, not just a chat box. <!-- DENYS: your own words here -->
+**This week.** I shipped the [Redline Supply](https://redline.sergushkin.dev) prototype, gave [agentic-ui](https://agentic-ui.sergushkin.dev/changelog) thirteen n8n-style pieces for showing a running agent, made a comment in [Agentic UX Lab](https://lab.sergushkin.dev) open the exact moment in a session, and put together a CV page template for the site. I want the agent UI to show what the agent is doing and let you step in, not just a chat box. <!-- DENYS: your own words here -->
 
 ### Selected work
 
-<p align="center"><a href="https://projects-gallery-pi.vercel.app"><b>Browse all prototypes by topic</b></a></p>
+<p align="center"><a href="https://projects.sergushkin.dev"><b>Browse all prototypes by topic</b></a></p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://world-parts.vercel.app"><img src="assets/cards/card-world-parts.jpg" alt="World Parts: a pump lifted out of the workshop scan, with the parts in that unit" width="100%"></a>
-      <br><b>World Parts</b> · <a href="https://world-parts.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/world-parts">Repo</a>
+      <a href="https://world-parts.sergushkin.dev"><img src="assets/cards/card-world-parts.jpg" alt="World Parts: a pump lifted out of the workshop scan, with the parts in that unit" width="100%"></a>
+      <br><b>World Parts</b> · <a href="https://world-parts.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/world-parts">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/world-parts.gif" alt="The view moves from the storeroom into the corridor." width="100%">
       </details>
     </td>
     <td width="50%" valign="top">
-      <a href="https://agentic-ui-docs.vercel.app"><img src="assets/cards/card-agentic-ui.jpg" alt="agentic-ui: how sure the agent is, and a cost centre a person can change" width="100%"></a>
-      <br><b>agentic-ui</b> · <a href="https://agentic-ui-docs.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/agentic-ui">Repo</a>
+      <a href="https://agentic-ui.sergushkin.dev"><img src="assets/cards/card-agentic-ui.jpg" alt="agentic-ui: how sure the agent is, and a cost centre a person can change" width="100%"></a>
+      <br><b>agentic-ui</b> · <a href="https://agentic-ui.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/agentic-ui">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/agentic-ui.gif" alt="An agent run checking an invoice, step by step." width="100%">
       </details>
@@ -74,15 +74,15 @@ I design and build interfaces for software that acts on its own: an AI agent doe
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://redline-supply-seven.vercel.app/requests/cmp_rohs/review"><img src="assets/cards/card-redline-supply.jpg" alt="Redline Supply: the current value beside the supplier's answer" width="100%"></a>
-      <br><b>Redline Supply</b> · <a href="https://redline-supply-seven.vercel.app/requests/cmp_rohs/review">Live</a> · <a href="https://github.com/sergushkincom/redline-supply">Repo</a>
+      <a href="https://redline.sergushkin.dev/requests/cmp_rohs/review"><img src="assets/cards/card-redline-supply.jpg" alt="Redline Supply: the current value beside the supplier's answer" width="100%"></a>
+      <br><b>Redline Supply</b> · <a href="https://redline.sergushkin.dev/requests/cmp_rohs/review">Live</a> · <a href="https://github.com/sergushkincom/redline-supply">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/redline-supply.gif" alt="Approving an IBAN that needs a second person." width="100%">
       </details>
     </td>
     <td width="50%" valign="top">
-      <a href="https://battery-because.pages.dev/assets/lechfeld-1/why?role=owner&amp;portfolio=kestrel&amp;period=7d&amp;loc=en-GB&amp;date=2026-11-18"><img src="assets/cards/card-battery-because.jpg" alt="Because: a battery console where the revenue comes with a reason" width="100%"></a>
-      <br><b>Because</b> · <a href="https://battery-because.pages.dev/assets/lechfeld-1/why?role=owner&amp;portfolio=kestrel&amp;period=7d&amp;loc=en-GB&amp;date=2026-11-18">Live</a> · <a href="https://github.com/sergushkincom/battery-because">Repo</a>
+      <a href="https://because.sergushkin.dev/assets/lechfeld-1/why?role=owner&amp;portfolio=kestrel&amp;period=7d&amp;loc=en-GB&amp;date=2026-11-18"><img src="assets/cards/card-battery-because.jpg" alt="Because: a battery console where the revenue comes with a reason" width="100%"></a>
+      <br><b>Because</b> · <a href="https://because.sergushkin.dev/assets/lechfeld-1/why?role=owner&amp;portfolio=kestrel&amp;period=7d&amp;loc=en-GB&amp;date=2026-11-18">Live</a> · <a href="https://github.com/sergushkincom/battery-because">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/battery-because.gif" alt="The revenue bridge drawing itself, bar by bar." width="100%">
       </details>
@@ -90,15 +90,15 @@ I design and build interfaces for software that acts on its own: an AI agent doe
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://workflow-canvas.pages.dev/experiments/workflow-canvas"><img src="assets/cards/card-workflow-canvas.jpg" alt="Workflow canvas: a flow that stops when it is not sure" width="100%"></a>
-      <br><b>Workflow canvas</b> · <a href="https://workflow-canvas.pages.dev/experiments/workflow-canvas">Live</a> · <a href="https://github.com/sergushkincom/workflow-canvas">Repo</a>
+      <a href="https://workflow.sergushkin.dev/experiments/workflow-canvas"><img src="assets/cards/card-workflow-canvas.jpg" alt="Workflow canvas: a flow that stops when it is not sure" width="100%"></a>
+      <br><b>Workflow canvas</b> · <a href="https://workflow.sergushkin.dev/experiments/workflow-canvas">Live</a> · <a href="https://github.com/sergushkincom/workflow-canvas">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/workflow-canvas.gif" alt="A test run that stops at 62 percent and asks before it routes the ticket." width="100%">
       </details>
     </td>
     <td width="50%" valign="top">
-      <a href="https://knowledge-atlas-abj.pages.dev"><img src="assets/cards/card-knowledge-atlas.jpg" alt="Knowledge Atlas: notes on a graph, and the ones the AI was unsure about" width="100%"></a>
-      <br><b>Knowledge Atlas</b> · <a href="https://knowledge-atlas-abj.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/knowledge-atlas">Repo</a>
+      <a href="https://atlas.sergushkin.dev"><img src="assets/cards/card-knowledge-atlas.jpg" alt="Knowledge Atlas: notes on a graph, and the ones the AI was unsure about" width="100%"></a>
+      <br><b>Knowledge Atlas</b> · <a href="https://atlas.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/knowledge-atlas">Repo</a>
       <br><details><summary>Watch it move</summary>
       <img src="assets/gifs/knowledge-atlas.gif" alt="Re-sorting the notes. Corrections stay where you put them." width="100%">
       </details>
@@ -109,13 +109,13 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 ### Recently shipped
 
 <!-- SHIPPED:START -->
-- [Show approval triage progress, filters, undo, and clicks saved](https://github.com/sergushkincom/agentic-ux-lab/pull/46) · [agentic-ux-lab](https://github.com/sergushkincom/agentic-ux-lab) · 21 Dec 2026
-- [Show keyboard shortcuts from the first screen](https://github.com/sergushkincom/erp-navigation-concept/pull/20) · [erp-navigation-concept](https://github.com/sergushkincom/erp-navigation-concept) · 21 Dec 2026
-- [Add search, match highlights, and a reset for empty filters](https://github.com/sergushkincom/projects-gallery/pull/26) · [projects-gallery](https://github.com/sergushkincom/projects-gallery) · 21 Dec 2026
-- [Add a view cube to Live 3D](https://github.com/sergushkincom/world-parts/pull/53) · [world-parts](https://github.com/sergushkincom/world-parts) · 21 Dec 2026
-- [Add staggered times and a confirmation receipt](https://github.com/sergushkincom/healthcare-ui/pull/14) · [healthcare-ui](https://github.com/sergushkincom/healthcare-ui) · 21 Dec 2026
+- [Add search, live filter counts, and a useful empty state](https://github.com/sergushkincom/ux-fixes/pull/13) · [ux-fixes](https://github.com/sergushkincom/ux-fixes) · 23 Dec 2026
+- [Add dispatch filters and Previous Next on the asset day chart](https://github.com/sergushkincom/battery-because/pull/20) · [battery-because](https://github.com/sergushkincom/battery-because) · 23 Dec 2026
+- [Add a studio shortcuts bar to the report](https://github.com/sergushkincom/echo/pull/7) · [echo](https://github.com/sergushkincom/echo) · 23 Dec 2026
+- [Show file thumbnails and a preview drawer before sending](https://github.com/sergushkincom/lade/pull/15) · [lade](https://github.com/sergushkincom/lade) · 23 Dec 2026
+- [feat: add canvas minimap and zoom controls](https://github.com/sergushkincom/workflow-canvas/pull/61) · [workflow-canvas](https://github.com/sergushkincom/workflow-canvas) · 23 Dec 2026
 
-Live demos: [agentic-ux-lab](https://agentic-ux-lab.pages.dev) · [erp-navigation-concept](https://erp-navigation-concept.pages.dev) · [projects-gallery](https://projects-gallery-pi.vercel.app) · [world-parts](https://world-parts.vercel.app) · [healthcare-ui](https://healthcare-ui.pages.dev)
+Live demos: [ux-fixes](https://ux-fixes.sergushkin.dev) · [battery-because](https://because.sergushkin.dev) · [echo](https://echo.sergushkin.dev) · [lade](https://lade.sergushkin.dev) · [workflow-canvas](https://workflow.sergushkin.dev)
 <!-- SHIPPED:END -->
 
 ### By topic
@@ -127,33 +127,33 @@ The whole list. Open a theme. A live link is here only when that demo is up.
 <table>
   <tr>
     <td width="24%" valign="top"><b>agentic-ui</b></td>
-    <td valign="top">What the agent is doing, how sure it is, and where a person can take the work back. Also as nodes in a <a href="https://agentic-ui-docs.vercel.app/examples/react-flow">React Flow canvas</a>.</td>
-    <td width="22%" valign="top" align="right"><a href="https://agentic-ui-docs.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/agentic-ui">Repo</a></td>
+    <td valign="top">What the agent is doing, how sure it is, and where a person can take the work back. Also as nodes in a <a href="https://agentic-ui.sergushkin.dev/examples/react-flow">React Flow canvas</a>.</td>
+    <td width="22%" valign="top" align="right"><a href="https://agentic-ui.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/agentic-ui">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Because</b></td>
     <td valign="top">A battery console where every number comes with the reason.</td>
-    <td width="22%" valign="top" align="right"><a href="https://battery-because.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/battery-because">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://because.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/battery-because">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Workflow canvas</b></td>
     <td valign="top">A ticket flow that stops and asks when it is not sure.</td>
-    <td width="22%" valign="top" align="right"><a href="https://workflow-canvas.pages.dev/experiments/workflow-canvas">Live</a> · <a href="https://github.com/sergushkincom/workflow-canvas">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://workflow.sergushkin.dev/experiments/workflow-canvas">Live</a> · <a href="https://github.com/sergushkincom/workflow-canvas">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Knowledge Atlas</b></td>
     <td valign="top">Notes an AI grouped, with the low-confidence ones marked so you can overrule them.</td>
-    <td width="22%" valign="top" align="right"><a href="https://knowledge-atlas-abj.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/knowledge-atlas">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://atlas.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/knowledge-atlas">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Permission rings</b></td>
     <td valign="top">How far a scheduling agent may go with other people's time.</td>
-    <td width="22%" valign="top" align="right"><a href="https://permission-rings.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/permission-rings">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://permission-rings.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/permission-rings">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Agentic UX Lab</b></td>
     <td valign="top">Interaction experiments for AI software, built in code.</td>
-    <td width="22%" valign="top" align="right"><a href="https://agentic-ux-lab.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/agentic-ux-lab">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://lab.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/agentic-ux-lab">Repo</a></td>
   </tr>
 </table>
 </details>
@@ -164,7 +164,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>World Parts</b></td>
     <td valign="top">Find a spare part in a segmented 3D plant, room by room.</td>
-    <td width="22%" valign="top" align="right"><a href="https://world-parts.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/world-parts">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://world-parts.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/world-parts">Repo</a></td>
   </tr>
 </table>
 </details>
@@ -175,22 +175,22 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Redline Supply</b></td>
     <td valign="top">Ask suppliers once, then approve every change with the old value, the new value, and the source.</td>
-    <td width="22%" valign="top" align="right"><a href="https://redline-supply-seven.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/redline-supply">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://redline.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/redline-supply">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>ERP navigation</b></td>
     <td valign="top">Six navigation layers on one ERP screen, and one rule so they agree.</td>
-    <td width="22%" valign="top" align="right"><a href="https://erp-navigation-concept.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/erp-navigation-concept">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://erp-nav.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/erp-navigation-concept">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Funding radar</b></td>
     <td valign="top">Which Munich-area startups have fresh money, an open role, and a reason to talk now?</td>
-    <td width="22%" valign="top" align="right"><a href="https://funding-radar-4zo.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/funding-radar">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://funding-radar.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/funding-radar">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Relative</b></td>
     <td valign="top">Whether one product is actually lower-impact, and which stage of its life makes the gap.</td>
-    <td width="22%" valign="top" align="right"><a href="https://impact-compare.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/impact-compare">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://impact.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/impact-compare">Repo</a></td>
   </tr>
 </table>
 </details>
@@ -201,27 +201,27 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Keyword Tracker</b></td>
     <td valign="top">What if the rank table is the chart?</td>
-    <td width="22%" valign="top" align="right"><a href="https://keyword-tracker-b3d.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/keyword-tracker">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://keywords.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/keyword-tracker">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Grocery first order</b></td>
     <td valign="top">What if a new customer saw the deal before building the cart?</td>
-    <td width="22%" valign="top" align="right"><a href="https://grocery-first-order-prototype.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/grocery-first-order-prototype">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://grocery.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/grocery-first-order-prototype">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>UX fixes</b></td>
     <td valign="top">What annoys me in products I use every day, and the fix, as a before and after you can drag.</td>
-    <td width="22%" valign="top" align="right"><a href="https://ux-fixes-rouge.vercel.app">Live</a> · <a href="https://github.com/sergushkincom/ux-fixes">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://ux-fixes.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/ux-fixes">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Lade</b></td>
     <td valign="top">Send heavy files as a link, with no account, and set how long the link lives.</td>
-    <td width="22%" valign="top" align="right"><a href="https://lade-3ev.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/lade">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://lade.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/lade">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Echo</b></td>
     <td valign="top">Is it the same song? The report shows the matching bars, then a person decides.</td>
-    <td width="22%" valign="top" align="right"><a href="https://echo-exy.pages.dev">Live</a> · <a href="https://github.com/sergushkincom/echo">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://echo.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/echo">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Application flow</b></td>
