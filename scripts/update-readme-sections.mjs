@@ -24,6 +24,34 @@ const PROFILE_REPO = "sergushkincom/sergushkincom";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
+// GitHub repository homepages still use the old Pages and Vercel hosts.
+// Rewrite those to the public sergushkin.dev subdomains, and keep any path.
+const PUBLIC_DEMO_HOSTS = new Map([
+  ["agentic-ui-docs.vercel.app", "agentic-ui.sergushkin.dev"],
+  ["world-parts.vercel.app", "world-parts.sergushkin.dev"],
+  ["lade-3ev.pages.dev", "lade.sergushkin.dev"],
+  ["erp-navigation-concept.pages.dev", "erp-nav.sergushkin.dev"],
+  ["permission-rings.vercel.app", "permission-rings.sergushkin.dev"],
+  ["battery-because.pages.dev", "because.sergushkin.dev"],
+  ["healthcare-ui.pages.dev", "healthcare-ui.sergushkin.dev"],
+  ["healthcare-ui-sage.vercel.app", "healthcare-ui.sergushkin.dev"],
+  ["projects-gallery-pi.vercel.app", "projects.sergushkin.dev"],
+  ["projects-gallery-16e.pages.dev", "projects.sergushkin.dev"],
+  ["impact-compare.vercel.app", "impact.sergushkin.dev"],
+  ["redline-supply-seven.vercel.app", "redline.sergushkin.dev"],
+  ["funding-radar-4zo.pages.dev", "funding-radar.sergushkin.dev"],
+  ["agentic-ux-lab.pages.dev", "lab.sergushkin.dev"],
+  ["workflow-canvas.pages.dev", "workflow.sergushkin.dev"],
+  ["keyword-tracker-b3d.pages.dev", "keywords.sergushkin.dev"],
+  ["knowledge-atlas-abj.pages.dev", "atlas.sergushkin.dev"],
+  ["echo-exy.pages.dev", "echo.sergushkin.dev"],
+  ["echo-similarity.vercel.app", "echo.sergushkin.dev"],
+  ["ux-fixes-rouge.vercel.app", "ux-fixes.sergushkin.dev"],
+  ["grocery-first-order-prototype.pages.dev", "grocery.sergushkin.dev"],
+  ["grocery-first-order-prototype.vercel.app", "grocery.sergushkin.dev"],
+  ["dx-grid-inspector.pages.dev", "grid-inspector.sergushkin.dev"],
+]);
+
 function mdText(value) {
   const text = String(value).replace(/\s+/g, " ").replace(/[\[\]<>]/g, "").trim();
   return text || "Untitled";
@@ -228,6 +256,26 @@ function isLiveHomepage(homepage) {
   return true;
 }
 
+function publicDemoHomepage(homepage) {
+  const value = String(homepage || "").trim();
+  let parsed;
+  try {
+    parsed = new URL(value);
+  } catch {
+    return value;
+  }
+  const nextHost = PUBLIC_DEMO_HOSTS.get(parsed.hostname.toLowerCase());
+  if (!nextHost) return value;
+  parsed.protocol = "https:";
+  parsed.hostname = nextHost;
+  let next = parsed.toString();
+  const originalHasPath = /[/?#]/.test(value.replace(/^https?:\/\/[^/?#]+/i, ""));
+  if (!originalHasPath && next.endsWith("/")) {
+    next = next.slice(0, -1);
+  }
+  return next;
+}
+
 async function liveDemosFor(pulls) {
   const demos = [];
   const seen = new Set();
@@ -236,7 +284,7 @@ async function liveDemosFor(pulls) {
     seen.add(pull.repo);
     const repo = await github(`/repos/${pull.repo}`);
     if (!isLiveHomepage(repo.homepage)) continue;
-    demos.push({ name: pull.repo.split("/")[1], homepage: String(repo.homepage).trim() });
+    demos.push({ name: pull.repo.split("/")[1], homepage: publicDemoHomepage(repo.homepage) });
   }
   return demos;
 }

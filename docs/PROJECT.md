@@ -12,7 +12,7 @@ On 21 Nov 2026 the line says, in first person: Redline Supply is live, agentic-u
 
 ## Recently shipped
 
-The block under the gallery, between `<!-- SHIPPED:START -->` and `<!-- SHIPPED:END -->`, is rewritten by `scripts/update-readme-sections.mjs`. It lists the five most recently merged pull requests in the public repositories. Each line has the title, which links to the pull request, the repository, and the merge date in UTC. When one of those repositories has a homepage set to a web address, that address is listed under Live demos. A homepage that is only github.com, or only the personal site (`sergushkin.dev`, or the old `sergushkin.com` address), is left off. This repository's homepage is the personal site, so it is not a live demo. The script does not check that a homepage returns 200. The Live links in the gallery and in By topic still follow that rule.
+The block under the gallery, between `<!-- SHIPPED:START -->` and `<!-- SHIPPED:END -->`, is rewritten by `scripts/update-readme-sections.mjs`. It lists the five most recently merged pull requests in the public repositories. Each line has the title, which links to the pull request, the repository, and the merge date in UTC. When one of those repositories has a homepage set to a web address, that address is listed under Live demos. A homepage that is only github.com, or only the personal site (`sergushkin.dev`, or the old `sergushkin.com` address), is left off. This repository's homepage is the personal site, so it is not a live demo. The GitHub homepages still use the old Pages and Vercel hosts, so the script rewrites those to the public `sergushkin.dev` subdomains and keeps any path. The script does not check that a homepage returns 200. The Live links in the gallery and in By topic still follow that rule.
 
 The search is `is:pr is:merged author:sergushkincom user:sergushkincom`, on the public GitHub API, with `GITHUB_TOKEN`. If the token cannot read public search, the script tries once without it.
 
@@ -35,7 +35,7 @@ Four groups: Agentic UI & AI agents, 3D & spatial, ERP & B2B tools, Small tools 
 Each row is the name, one plain sentence, a Live link, and a Repo link.
 
 - Add a Live link only after a request to that URL returns 200. A redirect that ends on 200 counts. If it does not, leave the live link off.
-- Prefer the homepage set on the GitHub repository when that homepage returns 200. Keyword Tracker is `https://keyword-tracker-b3d.pages.dev`. It returned 200 on 14 Dec 2026. The repository homepage is this address, and the profile uses it. `https://denys-keyword-tracker.vercel.app` and `https://keyword-tracker-nine.vercel.app` returned 200 on 28 Nov 2026.
+- Prefer the public `sergushkin.dev` subdomain when it returns 200. Keyword Tracker is `https://keywords.sergushkin.dev`. It returned 200 on 23 Dec 2026. The GitHub homepage is still `https://keyword-tracker-b3d.pages.dev`, and the profile uses the subdomain. `https://denys-keyword-tracker.vercel.app` and `https://keyword-tracker-nine.vercel.app` returned 200 on 28 Nov 2026.
 - The gallery may open the screen in the picture. The topic row opens the repository homepage. Both have to return 200. On 21 Nov 2026 the gallery deep links were the Redline review table and the Because "why revenue changed" page.
 - A Repo link has to be a public GitHub page. If it 404s while signed out, do not link it.
 - Design engineering shelf has no separate demo. The row links the repository only.
@@ -47,7 +47,7 @@ To add a project, copy a `<tr>` into the group it belongs to. Keep the sentence 
 
 ## Gallery
 
-Six cells, two columns: World Parts, agentic-ui, Redline Supply, Because, Workflow canvas, Knowledge Atlas. Above the cards is the link "Browse all prototypes by topic", to https://projects-gallery-pi.vercel.app. That page filters the prototypes. Keep the link. It is not a second image grid.
+Six cells, two columns: World Parts, agentic-ui, Redline Supply, Because, Workflow canvas, Knowledge Atlas. Above the cards is the link "Browse all prototypes by topic", to https://projects.sergushkin.dev. That page filters the prototypes. Keep the link. It is not a second image grid.
 
 The pictures are 1280×640, two to one. Three columns made that ratio a thin strip, too short to read the type, so each row is two cells. Every image is `width="100%"`. The cards bring their own background, so the same files sit on GitHub's light page and dark page without a second set.
 
