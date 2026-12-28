@@ -6,6 +6,15 @@
 </picture>
 </a>
 
+### Featured: world-parts
+
+<a href="https://world-parts.sergushkin.dev">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/featured/world-parts-dark.gif">
+  <img alt="World Parts: the live 3D workshop scan orbits, then a search finds the mechanical seal in cabinet B1." src="assets/featured/world-parts-light.gif" width="100%">
+</picture>
+</a>
+
 <!-- RECENT-CARDS:START -->
 ### Recently shipped
 

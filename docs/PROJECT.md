@@ -2,7 +2,9 @@
 
 This repository is the GitHub profile page: [github.com/sergushkincom](https://github.com/sergushkincom). GitHub renders `README.md` and strips JavaScript, so a filter has to be a `<details>` block, not a script.
 
-The page is, in order: the banner, a row of three Recently shipped cards, two sentences, the **This week** line, one image gallery, **Recently shipped**, the full list grouped by topic, the note on working with AI agents, **Ideas I want to try**, a short career list, and the links.
+The page is, in order: the banner, a large Featured: world-parts card, a row of three Recently shipped cards, two sentences, the **This week** line, one image gallery, **Recently shipped**, the full list grouped by topic, the note on working with AI agents, **Ideas I want to try**, a short career list, and the links.
+
+The featured card sits above Recently shipped. It is a looping GIF of the live World Parts 3D scan, light and dark files in `assets/featured/`, inside `<picture>`. The card links to https://world-parts.sergushkin.dev. The clip shows an orbit of the workshop, then a search that finds a part. Keep each file under about 3MB.
 
 ## This week
 
