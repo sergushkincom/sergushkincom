@@ -109,13 +109,13 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 ### Recently shipped
 
 <!-- SHIPPED:START -->
-- [Add search, live filter counts, and a useful empty state](https://github.com/sergushkincom/ux-fixes/pull/13) · [ux-fixes](https://github.com/sergushkincom/ux-fixes) · 23 Dec 2026
-- [Add dispatch filters and Previous Next on the asset day chart](https://github.com/sergushkincom/battery-because/pull/20) · [battery-because](https://github.com/sergushkincom/battery-because) · 23 Dec 2026
-- [Add a studio shortcuts bar to the report](https://github.com/sergushkincom/echo/pull/7) · [echo](https://github.com/sergushkincom/echo) · 23 Dec 2026
-- [Show file thumbnails and a preview drawer before sending](https://github.com/sergushkincom/lade/pull/15) · [lade](https://github.com/sergushkincom/lade) · 23 Dec 2026
-- [feat: add canvas minimap and zoom controls](https://github.com/sergushkincom/workflow-canvas/pull/61) · [workflow-canvas](https://github.com/sergushkincom/workflow-canvas) · 23 Dec 2026
+- [Add a generated office still from Infinigen](https://github.com/sergushkincom/world-parts/pull/59) · [world-parts](https://github.com/sergushkincom/world-parts) · 27 Dec 2026
+- [Time the fold test by the animation, not the wall clock](https://github.com/sergushkincom/redline-supply/pull/20) · [redline-supply](https://github.com/sergushkincom/redline-supply) · 26 Dec 2026
+- [Add a link preview image](https://github.com/sergushkincom/instaffo-application-flow/pull/10) · [instaffo-application-flow](https://github.com/sergushkincom/instaffo-application-flow) · 26 Dec 2026
+- [Let the keyboard reach code blocks that scroll](https://github.com/sergushkincom/agentic-ui/pull/84) · [agentic-ui](https://github.com/sergushkincom/agentic-ui) · 26 Dec 2026
+- [Make the status labels readable in the light theme](https://github.com/sergushkincom/world-parts/pull/57) · [world-parts](https://github.com/sergushkincom/world-parts) · 26 Dec 2026
 
-Live demos: [ux-fixes](https://ux-fixes.sergushkin.dev) · [battery-because](https://because.sergushkin.dev) · [echo](https://echo.sergushkin.dev) · [lade](https://lade.sergushkin.dev) · [workflow-canvas](https://workflow.sergushkin.dev)
+Live demos: [world-parts](https://world-parts.sergushkin.dev) · [redline-supply](https://redline.sergushkin.dev) · [instaffo-application-flow](https://instaffo-application-flow.vercel.app) · [agentic-ui](https://agentic-ui.sergushkin.dev)
 <!-- SHIPPED:END -->
 
 ### By topic
