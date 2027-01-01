@@ -14,7 +14,7 @@ On 21 Nov 2026 the line says, in first person: Redline Supply is live, agentic-u
 
 The block under the gallery, between `<!-- SHIPPED:START -->` and `<!-- SHIPPED:END -->`, is rewritten by `scripts/update-readme-sections.mjs`. It lists the five most recently merged pull requests in the public repositories. Each line has the title, which links to the pull request, the repository, and the merge date in UTC. When one of those repositories has a homepage set to a web address, that address is listed under Live demos. A homepage that is only github.com, or only the personal site (`sergushkin.dev`, or the old `sergushkin.com` address), is left off. This repository's homepage is the personal site, so it is not a live demo. The GitHub homepages still use the old Pages and Vercel hosts, so the script rewrites those to the public `sergushkin.dev` subdomains and keeps any path. The script does not check that a homepage returns 200. The Live links in the gallery and in By topic still follow that rule.
 
-The search is `is:pr is:merged author:sergushkincom user:sergushkincom`, on the public GitHub API, with `GITHUB_TOKEN`. If the token cannot read public search, the script tries once without it.
+The script lists public repositories for `sergushkincom` and reads closed pull requests from each one. It keeps the five with the latest merge date. It does not use the search API. A private repository is left out, so a pull request there does not appear. If the token cannot read a public list, the script tries once without it.
 
 `.github/workflows/recently-shipped.yml` runs the script every Monday at 06:00 UTC, and when someone starts the workflow by hand. GitHub may start the scheduled run a few minutes late. The workflow commits `README.md` only when the generated text changed, as github-actions[bot]. It does not open a pull request, and it does not commit any other file.
 
@@ -24,13 +24,13 @@ The card row is the three pictures directly under the banner, between `<!-- RECE
 
 ## Ideas
 
-The block before the career list, between `<!-- IDEAS:START -->` and `<!-- IDEAS:END -->`, is rewritten by the same script. It links up to six open issues, newest first, whose titles start with `Idea:`. The last line asks people to comment on the issue. Do not enable Discussions. An idea that is not an open issue with that title does not appear.
+The block before the career list, between `<!-- IDEAS:START -->` and `<!-- IDEAS:END -->`, is rewritten by the same script. It lists open issues on the public repositories and keeps titles that start with `Idea:`. It shows up to six, newest first. If more are open, the next line links the GitHub search for the rest. The last line asks people to comment on the issue. Do not enable Discussions. An idea that is not an open issue with that title does not appear.
 
 The Monday workflow updates this block together with Recently shipped. Pull requests run `.github/workflows/check-profile-sections.yml`, which runs `node scripts/update-readme-sections.mjs --dry-run`. The dry run fetches the same data, checks the markers, and does not write the file.
 
 ## By topic
 
-Four groups: Agentic UI & AI agents, 3D & spatial, ERP & B2B tools, Small tools & experiments.
+Five groups: Agentic UI & AI agents, 3D & spatial, ERP & B2B tools, Small tools & experiments, Security & trust.
 
 Each row is the name, one plain sentence, a Live link, and a Repo link.
 
