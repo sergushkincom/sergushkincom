@@ -21,13 +21,13 @@
       <br><a href="https://echo.sergushkin.dev/cases/northern-lights-glasshouse">Echo</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/sergushkincom/instaffo-application-flow">
+      <a href="https://instaffo.sergushkin.dev">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/shipped/instaffo-dark.jpg">
           <img alt="Application flow: the first questions on a phone, with the notice period filled in." src="assets/shipped/instaffo-light.jpg" width="100%">
         </picture>
       </a>
-      <br><a href="https://github.com/sergushkincom/instaffo-application-flow">Application flow</a>
+      <br><a href="https://instaffo.sergushkin.dev">Application flow</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://agentic-ui.sergushkin.dev">
@@ -49,7 +49,7 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 
 <!-- this-week: edit the next line by hand. No GitHub Action. See docs/PROJECT.md. -->
 
-**This week.** I shipped the [Redline Supply](https://redline.sergushkin.dev) prototype, gave [agentic-ui](https://agentic-ui.sergushkin.dev/changelog) thirteen n8n-style pieces for showing a running agent, made a comment in [Agentic UX Lab](https://lab.sergushkin.dev) open the exact moment in a session, and put together a CV page template for the site. I want the agent UI to show what the agent is doing and let you step in, not just a chat box. <!-- DENYS: your own words here -->
+**This week.** [sergushkin.dev](https://sergushkin.dev) is live, and on 1 Jan I merged the footer year, the CV PDF, and the writing pages. I also merged phone layouts on [Redline Supply](https://redline.sergushkin.dev) and [Workflow canvas](https://workflow.sergushkin.dev/experiments/workflow-canvas), put the [application flow](https://instaffo.sergushkin.dev) on its own subdomain, and I have ten prototype redesigns plus the first [How They Got In](https://github.com/sergushkincom/howtheygotin/pull/1) pull request in review. <!-- DENYS: your own words here -->
 
 ### Selected work
 
@@ -109,13 +109,13 @@ I design and build interfaces for software that acts on its own: an AI agent doe
 ### Recently shipped
 
 <!-- SHIPPED:START -->
-- [Add a generated office still from Infinigen](https://github.com/sergushkincom/world-parts/pull/59) · [world-parts](https://github.com/sergushkincom/world-parts) · 27 Dec 2026
-- [Time the fold test by the animation, not the wall clock](https://github.com/sergushkincom/redline-supply/pull/20) · [redline-supply](https://github.com/sergushkincom/redline-supply) · 26 Dec 2026
-- [Add a link preview image](https://github.com/sergushkincom/instaffo-application-flow/pull/10) · [instaffo-application-flow](https://github.com/sergushkincom/instaffo-application-flow) · 26 Dec 2026
-- [Let the keyboard reach code blocks that scroll](https://github.com/sergushkincom/agentic-ui/pull/84) · [agentic-ui](https://github.com/sergushkincom/agentic-ui) · 26 Dec 2026
-- [Make the status labels readable in the light theme](https://github.com/sergushkincom/world-parts/pull/57) · [world-parts](https://github.com/sergushkincom/world-parts) · 26 Dec 2026
+- [Export and import the personal tracking](https://github.com/sergushkincom/funding-radar/pull/19) · [funding-radar](https://github.com/sergushkincom/funding-radar) · 1 Jan 2027
+- [Make reports and suppliers readable on a phone](https://github.com/sergushkincom/redline-supply/pull/24) · [redline-supply](https://github.com/sergushkincom/redline-supply) · 1 Jan 2027
+- [Give the phone canvas more room](https://github.com/sergushkincom/workflow-canvas/pull/69) · [workflow-canvas](https://github.com/sergushkincom/workflow-canvas) · 1 Jan 2027
+- [Add a favicon](https://github.com/sergushkincom/agentic-ux-lab/pull/44) · [agentic-ux-lab](https://github.com/sergushkincom/agentic-ux-lab) · 31 Dec 2026
+- [Add a favicon](https://github.com/sergushkincom/grocery-first-order-prototype/pull/29) · [grocery-first-order-prototype](https://github.com/sergushkincom/grocery-first-order-prototype) · 31 Dec 2026
 
-Live demos: [world-parts](https://world-parts.sergushkin.dev) · [redline-supply](https://redline.sergushkin.dev) · [instaffo-application-flow](https://instaffo-application-flow.vercel.app) · [agentic-ui](https://agentic-ui.sergushkin.dev)
+Live demos: [funding-radar](https://funding-radar.sergushkin.dev) · [redline-supply](https://redline.sergushkin.dev) · [workflow-canvas](https://workflow.sergushkin.dev/experiments/workflow-canvas) · [agentic-ux-lab](https://lab.sergushkin.dev) · [grocery-first-order-prototype](https://grocery.sergushkin.dev)
 <!-- SHIPPED:END -->
 
 ### By topic
@@ -226,7 +226,7 @@ The whole list. Open a theme. A live link is here only when that demo is up.
   <tr>
     <td width="24%" valign="top"><b>Application flow</b></td>
     <td valign="top">The questions after you start an application, in small groups, on a phone.</td>
-    <td width="22%" valign="top" align="right"><a href="https://github.com/sergushkincom/instaffo-application-flow">Repo</a></td>
+    <td width="22%" valign="top" align="right"><a href="https://instaffo.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/instaffo-application-flow">Repo</a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><b>Design engineering shelf</b></td>
@@ -237,6 +237,27 @@ The whole list. Open a theme. A live link is here only when that demo is up.
     <td width="24%" valign="top"><b>DX Grid Inspector</b></td>
     <td valign="top">Can a colour field refuse a value the browser can't read? Contribution.</td>
     <td width="22%" valign="top" align="right"><a href="https://github.com/JennHull-builds/dx-grid-inspector">Repo</a> · <a href="https://github.com/JennHull-builds/dx-grid-inspector/pull/7">Pull request</a></td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><b>Copycrab</b></td>
+    <td valign="top">A Mac menu bar app that reads text off the screen, offline.</td>
+    <td width="22%" valign="top" align="right"><a href="https://github.com/sergushkincom/copycrab">Repo</a></td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><b>Projects gallery</b></td>
+    <td valign="top">A filterable gallery of the live prototypes.</td>
+    <td width="22%" valign="top" align="right"><a href="https://projects.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/projects-gallery">Repo</a></td>
+  </tr>
+</table>
+</details>
+
+<details>
+<summary><b>Security &amp; trust</b></summary>
+<table>
+  <tr>
+    <td width="24%" valign="top"><b>How They Got In</b></td>
+    <td valign="top">How attackers actually got in: root-cause breakdowns of security breaches with primary sources.</td>
+    <td width="22%" valign="top" align="right"><a href="https://github.com/sergushkincom/howtheygotin">Repo</a></td>
   </tr>
 </table>
 </details>

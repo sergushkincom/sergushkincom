@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Rewrites the Recently shipped and Ideas blocks in README.md.
-// Reads public GitHub search results. Writes only the text between those markers.
+// Reads public repositories over the GitHub REST API. Writes only the text between those markers.
 // The card row under the banner, between RECENT-CARDS markers, is left as it is.
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -16,11 +16,12 @@ const IDEAS_END = "<!-- IDEAS:END -->";
 const CARDS_START = "<!-- RECENT-CARDS:START -->";
 const CARDS_END = "<!-- RECENT-CARDS:END -->";
 
-const PR_QUERY = "is:pr is:merged author:sergushkincom user:sergushkincom";
-const IDEA_QUERY = "is:issue is:open user:sergushkincom Idea in:title";
 const PR_LIMIT = 5;
 const IDEA_LIMIT = 6;
 const PROFILE_REPO = "sergushkincom/sergushkincom";
+const OWNER = "sergushkincom";
+const IDEA_SEARCH_URL =
+  "https://github.com/search?q=is%3Aissue+is%3Aopen+user%3Asergushkincom+%22Idea%3A%22+in%3Atitle&type=issues";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -50,6 +51,7 @@ const PUBLIC_DEMO_HOSTS = new Map([
   ["grocery-first-order-prototype.pages.dev", "grocery.sergushkin.dev"],
   ["grocery-first-order-prototype.vercel.app", "grocery.sergushkin.dev"],
   ["dx-grid-inspector.pages.dev", "grid-inspector.sergushkin.dev"],
+  ["instaffo-application-flow.vercel.app", "instaffo.sergushkin.dev"],
 ]);
 
 function mdText(value) {
@@ -70,9 +72,9 @@ function formatDate(iso) {
 }
 
 function repoFullName(item) {
-  const fullName = String(item.repository_url || "").split("/repos/")[1];
+  const fullName = String(item.repository_url || item.full_name || "").split("/repos/").pop();
   if (!fullName || !/^[\w.-]+\/[\w.-]+$/.test(fullName)) {
-    throw new Error("A search result had no repository name.");
+    throw new Error("A GitHub result had no repository name.");
   }
   return fullName;
 }
@@ -190,14 +192,18 @@ function renderShipped(pulls, demos) {
   return lines.join("\n");
 }
 
-function renderIdeas(ideas) {
+function renderIdeas(ideas, total = ideas.length) {
+  const shown = ideas.slice(0, IDEA_LIMIT);
   const lines =
-    ideas.length === 0
+    shown.length === 0
       ? ["No open issue is titled Idea: yet."]
-      : ideas.map((idea) => {
+      : shown.map((idea) => {
           const repo = idea.repo.split("/")[1];
           return `- [${mdText(idea.title)}](${mdDestination(idea.url)}) · [${mdText(repo)}](https://github.com/${idea.repo})`;
         });
+  if (total > shown.length) {
+    lines.push("", `[All open Idea issues](${IDEA_SEARCH_URL})`);
+  }
   lines.push("", "Comment on an issue if you want to talk about it.");
   return lines.join("\n");
 }
@@ -231,21 +237,23 @@ async function github(pathname, allowAnonymousRetry = true) {
   return response.json();
 }
 
-async function searchIssues(query) {
-  const params = new URLSearchParams({
-    q: query,
-    sort: "updated",
-    order: "desc",
-    per_page: "100",
-  });
-  const payload = await github(`/search/issues?${params}`);
-  if (!Array.isArray(payload.items)) {
-    throw new Error("GitHub search returned no items.");
+async function githubPages(pathname) {
+  const items = [];
+  for (let page = 1; page <= 10; page += 1) {
+    const join = pathname.includes("?") ? "&" : "?";
+    const chunk = await github(`${pathname}${join}per_page=100&page=${page}`);
+    if (!Array.isArray(chunk)) {
+      throw new Error(`GitHub returned no list for ${pathname.split("?")[0]}.`);
+    }
+    items.push(...chunk);
+    if (chunk.length < 100) break;
   }
-  if (payload.incomplete_results) {
-    console.error("GitHub search marked the result as incomplete. Using what came back.");
-  }
-  return payload.items;
+  return items;
+}
+
+async function publicRepos() {
+  const repos = await githubPages(`/users/${OWNER}/repos?type=owner&sort=full_name`);
+  return repos.filter((repo) => repo && repo.full_name && !repo.archived && !repo.private);
 }
 
 function isLiveHomepage(homepage) {
@@ -290,31 +298,47 @@ async function liveDemosFor(pulls) {
 }
 
 async function recentPulls() {
-  const items = await searchIssues(PR_QUERY);
-  return items
-    .filter((item) => item.pull_request && item.pull_request.merged_at)
-    .map((item) => ({
-      title: item.title,
-      url: githubWebUrl(item.html_url, "pull"),
-      repo: repoFullName(item),
-      mergedAt: item.pull_request.merged_at,
-    }))
+  const repos = await publicRepos();
+  const pulls = [];
+  for (const repo of repos) {
+    const items = await github(
+      `/repos/${repo.full_name}/pulls?state=closed&sort=updated&direction=desc&per_page=30`,
+    );
+    if (!Array.isArray(items)) {
+      throw new Error(`GitHub returned no pull requests for ${repo.full_name}.`);
+    }
+    for (const item of items) {
+      if (!item.merged_at) continue;
+      pulls.push({
+        title: item.title,
+        url: githubWebUrl(item.html_url, "pull"),
+        repo: repo.full_name,
+        mergedAt: item.merged_at,
+      });
+    }
+  }
+  return pulls
     .sort((a, b) => b.mergedAt.localeCompare(a.mergedAt) || a.url.localeCompare(b.url))
     .slice(0, PR_LIMIT);
 }
 
 async function openIdeas() {
-  const items = await searchIssues(IDEA_QUERY);
-  return items
-    .filter((item) => !item.pull_request && /^Idea:\s*\S/.test(item.title || ""))
-    .map((item) => ({
-      title: item.title,
-      url: githubWebUrl(item.html_url, "issue"),
-      repo: repoFullName(item),
-      createdAt: item.created_at || "",
-    }))
-    .sort((a, b) => b.createdAt.localeCompare(a.createdAt) || a.url.localeCompare(b.url))
-    .slice(0, IDEA_LIMIT);
+  const repos = await publicRepos();
+  const ideas = [];
+  for (const repo of repos) {
+    if (!repo.has_issues) continue;
+    const items = await githubPages(`/repos/${repo.full_name}/issues?state=open`);
+    for (const item of items) {
+      if (item.pull_request || !/^Idea:\s*\S/.test(item.title || "")) continue;
+      ideas.push({
+        title: item.title,
+        url: githubWebUrl(item.html_url, "issue"),
+        repo: repo.full_name,
+        createdAt: item.created_at || "",
+      });
+    }
+  }
+  return ideas.sort((a, b) => b.createdAt.localeCompare(a.createdAt) || a.url.localeCompare(b.url));
 }
 
 function usage() {
@@ -333,7 +357,7 @@ async function main() {
   const pulls = await recentPulls();
   const demos = await liveDemosFor(pulls);
   const ideas = await openIdeas();
-  const next = applySections(source, renderShipped(pulls, demos), renderIdeas(ideas));
+  const next = applySections(source, renderShipped(pulls, demos), renderIdeas(ideas, ideas.length));
   const changed = next !== source;
   console.log(`Recently shipped: ${pulls.length} pull request${pulls.length === 1 ? "" : "s"}, ${demos.length} live demo${demos.length === 1 ? "" : "s"}.`);
   console.log(`Ideas: ${ideas.length}.`);

@@ -4,7 +4,7 @@ Read [docs/PROJECT.md](docs/PROJECT.md) before editing `README.md`. This file is
 
 - Keep the banner and the section "How I work with AI agents".
 - One image gallery. Do not add a second grid of the same projects. Three Recently shipped cards sit under the banner. The weekly Action does not rewrite that row.
-- The full list is the four `<details>` groups under "By topic". GitHub strips JavaScript, so do not add a script, a filter widget, or an Action to maintain them. The weekly Action rewrites only the marked Recently shipped and Ideas blocks. It leaves the card row under the banner alone.
+- The full list is the five `<details>` groups under "By topic". GitHub strips JavaScript, so do not add a script, a filter widget, or an Action to maintain them. The weekly Action rewrites only the marked Recently shipped and Ideas blocks. It leaves the card row under the banner alone.
 - A Live link stays only after you have seen HTTP 200 yourself, following redirects. Use the homepage set on the GitHub repository when it returns 200.
 - Keyword Tracker is `https://keywords.sergushkin.dev`. It returned 200 on 23 Dec 2026. The GitHub homepage is still the old Pages address, and the profile uses the subdomain.
 - Do not link healthcare-ui.
