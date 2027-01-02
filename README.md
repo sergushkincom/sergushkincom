@@ -199,6 +199,11 @@ The whole list. Open a theme. A live link is here only when that demo is up.
 <summary><b>Small tools &amp; experiments</b></summary>
 <table>
   <tr>
+    <td width="24%" valign="top"><b>How They Got In</b></td>
+    <td valign="top">How the attackers actually got in, from the primary sources, with a quote and a link for every claim.</td>
+    <td width="22%" valign="top" align="right"><a href="https://howtheygotin.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/howtheygotin">Repo</a></td>
+  </tr>
+  <tr>
     <td width="24%" valign="top"><b>Keyword Tracker</b></td>
     <td valign="top">What if the rank table is the chart?</td>
     <td width="22%" valign="top" align="right"><a href="https://keywords.sergushkin.dev">Live</a> · <a href="https://github.com/sergushkincom/keyword-tracker">Repo</a></td>
